@@ -227,9 +227,8 @@ export async function refresh({ body, set }: any) {
   return { accessToken }
 }
 
-export async function activate({ body, set, params }: any) {
-  const token = params.token
-  const { password, name } = body
+export async function activate({ body, set }: any) {
+  const { token, password, name } = body
 
   const activations = await pool`
     SELECT * FROM user_activations

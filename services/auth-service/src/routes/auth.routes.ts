@@ -54,10 +54,11 @@ export const authRoutes = new Elysia({ prefix: '/auth' })
         }
     )
     .post(
-        '/activate/:token',
+        '/activate',
         activate,
         {
             body: t.Object({
+                token: t.String(),
                 password: t.String({ minLength: 6 }),
                 name: t.String()
             })
