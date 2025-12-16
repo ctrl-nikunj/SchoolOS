@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "lib": ["ES2022"],
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "resolveJsonModule": true,
+        "baseUrl": ".",
+        "paths": {
+            "@utils/*": ["packages/utils/src/*"],
+            "@config/*": ["packages/config/src/*"],
+            "@db/*": ["packages/db/src/*"]
+        },
+        "outDir": "dist"
+    },
+    "exclude": ["node_modules", "dist"],
+    "include": ["src"]
+}
